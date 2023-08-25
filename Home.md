@@ -1,1 +1,1 @@
-Welcome to the extelega wiki!
+Wiki [here](https://hamystudio.gitbook.io/extelega/)
